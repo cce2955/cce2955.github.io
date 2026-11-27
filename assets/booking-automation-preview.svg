@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="40" x2="1120" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111A36"/>
+      <stop offset="0.48" stop-color="#071124"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="line" x1="220" y1="0" x2="940" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="0.52" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" rx="34" fill="url(#bg)"/>
+  <circle cx="1050" cy="80" r="240" fill="#4F46E5" fill-opacity="0.11"/>
+  <circle cx="120" cy="620" r="250" fill="#06B6D4" fill-opacity="0.08"/>
+  <path d="M0 112H1200M0 230H1200M0 348H1200M0 466H1200M0 584H1200" stroke="#94A3B8" stroke-opacity="0.05"/>
+  <path d="M150 0V700M350 0V700M550 0V700M750 0V700M950 0V700" stroke="#94A3B8" stroke-opacity="0.04"/>
+
+  <rect x="56" y="48" width="1088" height="604" rx="28" fill="#020617" fill-opacity="0.64" stroke="#CBD5E1" stroke-opacity="0.13"/>
+  <rect x="56" y="48" width="1088" height="48" rx="28" fill="#0F172A" fill-opacity="0.84"/>
+  <circle cx="84" cy="72" r="6" fill="#FB7185"/>
+  <circle cx="104" cy="72" r="6" fill="#FBBF24"/>
+  <circle cx="124" cy="72" r="6" fill="#34D399"/>
+  <text x="600" y="78" text-anchor="middle" fill="#94A3B8" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">QUALITY ENGINEERING CONSOLE</text>
+
+  <text x="96" y="154" fill="#67E8F9" font-family="Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="4">PLAYWRIGHT + TYPESCRIPT</text>
+  <text x="96" y="210" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="48" font-weight="850">Booking QA Automation</text>
+  <text x="96" y="247" fill="#94A3B8" font-family="Arial, sans-serif" font-size="20">Backend contracts. Customer workflows. Cross-layer proof.</text>
+
+  <path d="M220 362H980" stroke="url(#line)" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+
+  <g>
+    <rect x="90" y="300" width="270" height="160" rx="22" fill="#0F172A" stroke="#67E8F9" stroke-opacity="0.55"/>
+    <text x="120" y="342" fill="#67E8F9" font-family="Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="3">API</text>
+    <text x="120" y="381" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="26" font-weight="800">Backend contracts</text>
+    <text x="120" y="414" fill="#94A3B8" font-family="Arial, sans-serif" font-size="16">Auth · CRUD · Validation</text>
+    <circle cx="326" cy="330" r="14" fill="#34D399" fill-opacity="0.2" stroke="#34D399"/>
+    <path d="M319 330L324 335L333 325" stroke="#A7F3D0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <rect x="465" y="300" width="270" height="160" rx="22" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.62"/>
+    <text x="495" y="342" fill="#A5B4FC" font-family="Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="3">UI</text>
+    <text x="495" y="381" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="26" font-weight="800">Guest workflows</text>
+    <text x="495" y="414" fill="#94A3B8" font-family="Arial, sans-serif" font-size="16">Search · Reserve · Confirm</text>
+    <circle cx="701" cy="330" r="14" fill="#34D399" fill-opacity="0.2" stroke="#34D399"/>
+    <path d="M694 330L699 335L708 325" stroke="#A7F3D0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g>
+    <rect x="840" y="300" width="270" height="160" rx="22" fill="#0F172A" stroke="#34D399" stroke-opacity="0.58"/>
+    <text x="870" y="342" fill="#6EE7B7" font-family="Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="3">INTEGRATION</text>
+    <text x="870" y="381" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="26" font-weight="800">Cross-layer proof</text>
+    <text x="870" y="414" fill="#94A3B8" font-family="Arial, sans-serif" font-size="16">API state → UI results</text>
+    <circle cx="1076" cy="330" r="14" fill="#34D399" fill-opacity="0.2" stroke="#34D399"/>
+    <path d="M1069 330L1074 335L1083 325" stroke="#A7F3D0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(90 508)">
+    <rect width="1020" height="96" rx="18" fill="#07101F" stroke="#CBD5E1" stroke-opacity="0.12"/>
+    <text x="28" y="35" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="2">CI PIPELINE</text>
+    <text x="28" y="68" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="21" font-weight="800">Type-check</text>
+    <path d="M170 58H225" stroke="#475569" stroke-width="2"/>
+    <circle cx="242" cy="58" r="7" fill="#34D399"/>
+    <text x="268" y="68" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="21" font-weight="800">11 tests</text>
+    <path d="M390 58H445" stroke="#475569" stroke-width="2"/>
+    <circle cx="462" cy="58" r="7" fill="#34D399"/>
+    <text x="488" y="68" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="21" font-weight="800">PR checks</text>
+    <path d="M625 58H680" stroke="#475569" stroke-width="2"/>
+    <circle cx="697" cy="58" r="7" fill="#34D399"/>
+    <text x="723" y="68" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="21" font-weight="800">Main green</text>
+    <rect x="900" y="27" width="92" height="42" rx="12" fill="#064E3B" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="946" y="54" text-anchor="middle" fill="#A7F3D0" font-family="Arial, sans-serif" font-size="13" font-weight="900" letter-spacing="2">PASSING</text>
+  </g>
+</svg>
